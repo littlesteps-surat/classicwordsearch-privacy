@@ -30,12 +30,12 @@
   <p class="brand">LittleSteps Lab · Classic Word Search</p>
   <nav aria-label="Legal pages"><a href="index.html" aria-current="page">Privacy Policy</a> | <a href="terms.html">Terms of Use</a> | <a href="#games-data">Manage / delete Play Games data</a> | <a href="#data-controls">Local and support data</a></nav>
   <h1>Privacy Policy</h1>
-  <p class="date">Last updated: 30 November 2026 (2026-11-30)</p>
+  <p class="date">Policy revision: <time datetime="2026-12-05">5 December 2026</time></p>
   <p>We are <strong>LittleSteps Lab</strong>, the developer and publisher of <strong>Classic Word Search</strong> (<strong>com.littlesteps.classicwordsearch</strong>). This policy explains the information used by our game and its optional services. For privacy questions, contact us at <a href="mailto:littlesteps.surat@gmail.com">littlesteps.surat@gmail.com</a>.</p>
 
   <div class="summary">
     <p><strong>In brief:</strong> your puzzles, preferences and personal best times stay on your device. We do not operate game accounts, take payments or synchronize puzzles to a server. Optional Google Play Games uses Google's profiles and leaderboards, not a separate LittleSteps account. Advertising, privacy messaging, enabled Play Games and eligible Google Play updates can process data off your device. Offline puzzles do not mean that these services collect no data.</p>
-    <p><strong>Your app version:</strong> this revision describes version 1.4, including its closed-testing build. Review the policy supplied with your installed version for its features.</p>
+    <p><strong>Your app version:</strong> this revision describes version 1.6, including its closed-testing build. The offline copy in Settings describes the build it came with; browser edits do not update an already-installed copy.</p>
     <p><strong>Play Games deletion:</strong> <a href="#games-data">manage or delete Classic Word Search's Google-hosted game data</a> using Google's self-service controls. Your device-only puzzles and best times are separate.</p>
   </div>
 
@@ -47,14 +47,14 @@
   <h2>2. Information stored locally</h2>
   <p>The game uses a bundled English vocabulary and private Android app storage. Its versioned saved-game file, <strong>game-state.json</strong>, can contain:</p>
   <ul>
-    <li>Level progress, current puzzle boards, found words, completion state and elapsed playing time.</li>
+    <li>Level progress, current puzzle boards, found words, completion state, elapsed playing time and the remaining time for each saved puzzle, including any earned extra time.</li>
     <li>Local best times and the word indices that have received a first-letter hint.</li>
     <li>Sound, music, light/dark theme, grayscale and grid-line preferences.</li>
     <li>Completed-puzzle counters and timestamps used to space automatic full-screen ads.</li>
   </ul>
   <p>Saved files can still carry legacy Welcome notice fields for compatibility. They do not control access, record consent or change the ad settings. Google SDKs can keep their own privacy state, caches and technical information. We do not operate an online player database, custom game backend, separate account system, payment service or cloud puzzle save.</p>
   <p>We do not upload saved boards, found or hinted words, or preferences to our servers or use them as ad-targeting fields. After optional Play Games sign-in, limited completion scores can be sent to Google as explained below. Local personal bests remain separate from Google's leaderboards.</p>
-  <p>Our original nature animation, letter tiles and celebrations are drawn on your device. Original music and game sounds are generated locally. Music plays only during an active puzzle, not on Home, in Settings or on results. Separate switches control the puzzle melody and short word/completion sounds. Playback respects foreground state and audio focus. We do not record audio, read your music library or download scenery or music tracks.</p>
+  <p>Our original nature animation, letter tiles and celebrations are drawn on your device. Original music and game sounds are generated locally. Music plays only during an active puzzle, not on Home, in Settings or on results. Separate switches control the puzzle melody and short sounds for finding words, finishing puzzles and the final five seconds. Playback respects foreground state and audio focus. We do not record audio, read your music library or download scenery or music tracks.</p>
 
   <h2>3. Google advertising and off-device data</h2>
   <p>The app includes <strong>Google Mobile Ads SDK 25.5.0</strong> for AdMob advertising. Google's SDK disclosure describes automatic collection and sharing for advertising, analytics and fraud prevention, including:</p>
@@ -78,10 +78,10 @@
   <ul>
     <li><strong>Banner:</strong> a bottom adaptive banner in a separate area outside the puzzle controls.</li>
     <li><strong>Interstitial:</strong> an automatic full-screen ad may appear at a results screen after at least two completed puzzles since the previous interstitial, subject to a minimum five-minute interval since the last full-screen ad. A rewarded ad also updates that timestamp, delaying the next automatic interstitial. Inventory, privacy status and foreground readiness can cause an eligible ad to be skipped.</li>
-    <li><strong>Optional rewarded video:</strong> the player explicitly chooses a video for one first-letter hint for an unfound, not-already-hinted word in the originating puzzle. The app grants the hint only when Google's SDK reports the reward as earned. Merely starting, closing or failing to load a video is not an earned reward. The hint does not solve the word, has no real-money value and cannot be bought or transferred.</li>
+    <li><strong>Optional rewarded ad:</strong> the player can choose an available ad for one first-letter hint for an unfound, not-already-hinted word, or for 45 more seconds on a puzzle that has run out of time. Each reward applies only to the puzzle attempt for which it was offered and only when the ads SDK reports it as earned. Starting, closing or failing to load an ad does not itself earn a reward. Neither reward solves a word or has real-money value, and neither can be bought or transferred.</li>
   </ul>
-  <p>The app does not show full-screen ads when opening or exiting the game or while it is in the background. Ordinary gameplay does not require choosing a rewarded ad. Google may receive ad-request data when ads are requested or preloaded while the app is in the foreground, even if the player never chooses a hint. AdMob test mode for a testing version does not turn off SDK processing. Ad availability, content filtering and Google's review or serving decisions are not guaranteed by this notice.</p>
-  <p>Tap the play icon labeled <strong>Watch ad for 1st letter</strong> to open a ready ad immediately. If none is ready, the icon is disabled and the game continues normally. The app does not queue a hint request for later display.</p>
+  <p>The app does not show full-screen ads when opening or exiting the game or while it is in the background. Ordinary gameplay does not require choosing a rewarded ad. Google may receive ad-request data when ads are requested or preloaded while the app is in the foreground, even if the player never chooses a reward. Demo ads in a testing build do not turn off SDK processing. Ad availability, content filtering and Google's review or serving decisions are not guaranteed by this notice.</p>
+  <p>Tap the video icon next to <strong>Hint</strong> to open a ready hint ad. When time runs out, <strong>Watch ad</strong> is available only if an ad is ready. <strong>Start over</strong> returns to Home without an ad and ends the expired attempt. Playing that level or difficulty again starts a new board without changing unlocked levels, personal bests or preferences. The expired board can remain in the local save until replaced so the game does not reuse it. The app does not queue a reward request for later display.</p>
 
   <h2>6. Optional Google Play updates</h2>
   <p>Eligible Google Play installations use <strong>Play In-App Updates 2.1.0</strong>. The app can check update availability on foreground entry or when you choose <strong>Check for updates</strong>. A flexible update uses Google's confirmation/download flow while the app remains usable; installation/restart requires your explicit action and a safe saved-game state.</p>
@@ -127,7 +127,9 @@
 
   <h2>9. Permissions and connectivity</h2>
   <p>The app declares <strong>Internet</strong> and <strong>network-state</strong> access for Google services. Its Google AD_ID permission is explicitly removed. Bundled Google/Android libraries can additionally declare normal advertising-services permissions and SDK service-management permissions; removal of AD_ID alone is not removal of every advertising-related capability.</p>
-  <p>The game does not request location, contacts, camera, microphone, broad file/media access or notification runtime permissions. It has no reminder or notification feature. Approximate location inferred by Google from an IP address does not require a location permission. Gameplay and reading bundled legal notices do not require a network connection; ads, privacy-message checks, Play Games authentication/leaderboards, external links, email and Play updates can use connectivity and your provider's data allowance.</p>
+  <p>The game does not request location, contacts, camera, microphone or broad file/media access. Approximate location inferred by Google from an IP address does not require a location permission. Gameplay and reading bundled legal notices do not require a network connection; ads, privacy-message checks, Play Games authentication/leaderboards, external links, email and Play updates can use connectivity and your provider's data allowance.</p>
+  <p><strong>Optional puzzle reminders:</strong> if notifications are allowed, Android can show one local reminder after you have been away for at least 24 hours. Opening the game cancels the pending reminder. The app asks for notification permission on Android 13 and newer. You can turn reminders off in Android's notification settings for Classic Word Search. Android may delay delivery. The app uses Android's boot-completed permission to keep the scheduled reminder across a reboot.</p>
+  <p>The reminder picks one of 20 messages bundled with the app. The pending reminder, whether the app requested notification permission and the last message choice are stored locally. The reminder does not transfer your activity, puzzle progress, or notification choices to us or require internet access, advertising, or a push service.</p>
 
   <h2 id="data-controls">10. Retention, removal and your choices</h2>
   <p><strong>Request deletion of information we control:</strong> email <a href="mailto:littlesteps.surat@gmail.com">littlesteps.surat@gmail.com</a> and name Classic Word Search. This includes support correspondence, subject to the retention and legal limits above. Do not send passwords, identity documents or unnecessary child information. Device-only progress and Google-held Play Games data use the separate controls described here.</p>
